@@ -1,16 +1,16 @@
 <div align="center">
 
-<!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,45:0f4c75,100:00b4d8&height=220&section=header&text=Mehrdad%20Maghsoudi&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=Applied%20Data%20Science%20%E2%80%A2%20AI%20%26%20LLMs%20%E2%80%A2%20Complex%20Networks%20%E2%80%A2%20Business%20Analytics&descAlignY=62&descSize=15&animation=fadeIn" width="100%" alt="Mehrdad Maghsoudi Banner" />
+<!-- Self-Hosted Header Banner (Always Loads Fast) -->
+<img src="./assets/header.svg" width="100%" alt="Mehrdad Maghsoudi Banner" />
 
 <!-- Typing Subtitle -->
 <a href="https://scholar.google.com/citations?user=IXSuDEgAAAAJ&hl=en">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&width=760&lines=Applied+Data+Scientist+%26+AI+Researcher+%40+Shahid+Beheshti+University;Patent+Intelligence+%E2%80%A2+Transformer+Embeddings+%E2%80%A2+Tech+Roadmapping;Complex+Networks+%E2%80%A2+Social+Network+Analysis+%E2%80%A2+Process+Mining+%2B+LLMs;54%2B+Publications+%E2%80%A2+890%2B+Citations+%E2%80%A2+h-index+16" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&width=760&lines=Applied+Data+Scientist+%26+AI+Researcher+%40+Shahid+Beheshti+University;Patent+Intelligence+%E2%80%A2+Transformer+Embeddings+%E2%80%A2+Tech+Roadmapping;Complex+Networks+%E2%80%A2+Social+Network+Analysis+%E2%80%A2+Process+Mining+%2B+LLMs" alt="Typing SVG" />
 </a>
 
 <br />
 
-<!-- Connect & Academic Impact Badges -->
+<!-- Connect Badges -->
 <p align="center">
   <a href="https://scholar.google.com/citations?user=IXSuDEgAAAAJ&hl=en">
     <img src="https://img.shields.io/badge/Google_Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Google Scholar" />
@@ -59,10 +59,10 @@ class MehrdadMaghsoudi:
             "Business Analytics, Sustainability & Decision Intelligence",
         ]
         self.venues = [
-            "Scientific Reports", "Annals of Operations Research",
-            "Journal of Cleaner Production", "Expert Systems with Applications",
-            "Knowledge-Based Systems", "Computers & Industrial Engineering",
-            "Journal of Environmental Management", "IEEE Access",
+            "Scientific Reports", "Knowledge-Based Systems",
+            "Expert Systems with Applications", "Journal of Cleaner Production",
+            "Annals of Operations Research", "Computers & Industrial Engineering",
+            "Applied Network Science", "IEEE Access",
         ]
 ```
 
@@ -92,25 +92,6 @@ class MehrdadMaghsoudi:
     </td>
   </tr>
 </table>
-
----
-
-### 📚 Selected Publications
-
-> Full list of **54+ peer-reviewed articles** available on **[Google Scholar](https://scholar.google.com/citations?user=IXSuDEgAAAAJ&hl=en)**.
-
-| Year | Title | Venue | Focus |
-| :---: | :--- | :--- | :---: |
-| **2026** | [Topological vulnerability and resilience assessment of urban metro networks: a comparative analysis of six global cities](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IXSuDEgAAAAJ&citation_for_view=IXSuDEgAAAAJ:f2IySw72cVMC) | *Applied Network Science* | `Complex Networks` |
-| **2026** | [Mapping technological maturity and evolution in food innovation using patent analysis](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IXSuDEgAAAAJ&citation_for_view=IXSuDEgAAAAJ:ZHo1McVdvXMC) | *Scientific Reports* | `Patent Analytics` |
-| **2026** | [Mapping the energy-transition innovation landscape with semantic patent embeddings](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IXSuDEgAAAAJ&citation_for_view=IXSuDEgAAAAJ:u_35RYKgDlwC) | *Energy Nexus* | `NLP · Embeddings` |
-| **2026** | [Mapping the emergence and maturation of sustainable supply chain technologies](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IXSuDEgAAAAJ&citation_for_view=IXSuDEgAAAAJ:hFOr9nPyWt4C) | *Annals of Operations Research* | `Lifecycle ML` |
-| **2026** | [Exploring the digital tourism ecosystem: unveiling user behavior through social network analysis](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IXSuDEgAAAAJ&citation_for_view=IXSuDEgAAAAJ:lSLTfruPkqcC) | *Humanities & Social Sciences Comm.* | `SNA · Ecosystem` |
-| **2025** | [Artificial intelligence and sustainable development: Public concerns and governance](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IXSuDEgAAAAJ&citation_for_view=IXSuDEgAAAAJ:JV2RwH3_ST0C) | *Cleaner Environmental Systems* (86+ cites) | `AI Governance` |
-| **2025** | [A novel approach to customer segmentation for product development on social media data](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IXSuDEgAAAAJ&citation_for_view=IXSuDEgAAAAJ:maZDTaKrznsC) | *Knowledge-Based Systems* | `ABSA · Text Mining` |
-| **2025** | [Technological trajectories in circular economy: Bridging patent analytics with SDGs](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IXSuDEgAAAAJ&citation_for_view=IXSuDEgAAAAJ:RHpTSmoSYBkC) | *Journal of Environmental Management* | `Circular Economy` |
-| **2023** | [Co-authorship network analysis of AI applications in sustainable supply chains](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IXSuDEgAAAAJ&citation_for_view=IXSuDEgAAAAJ:LkGwnXOMwfcC) | *Journal of Cleaner Production* (96+ cites) | `AI · SNA` |
-| **2022** | [On the Co-authorship network analysis in the Process Mining research community](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IXSuDEgAAAAJ&citation_for_view=IXSuDEgAAAAJ:UeHWp8X0CEIC) | *Expert Systems with Applications* (73+ cites) | `Process Mining` |
 
 ---
 
@@ -155,6 +136,32 @@ class MehrdadMaghsoudi:
 
 ---
 
+### 📚 Selected Technical Publications
+
+<details>
+<summary><b>Click to expand top-venue technical papers (Nature Portfolio, Elsevier Q1, Springer & IEEE)</b> — <a href="https://scholar.google.com/citations?user=IXSuDEgAAAAJ&hl=en">View all 54+ on Google Scholar</a></summary>
+
+<br />
+
+| Venue | Year | Title | Technical Focus |
+| :--- | :---: | :--- | :---: |
+| ***Scientific Reports*** *(Nature Portfolio)* | 2026 | [Mapping technological maturity and evolution in food innovation using patent analysis](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IXSuDEgAAAAJ&citation_for_view=IXSuDEgAAAAJ:ZHo1McVdvXMC) | `Patent Mining · S-Curve` |
+| ***Knowledge-Based Systems*** *(Q1)* | 2025 | [A novel approach to customer segmentation for product development on social media data: integrating aspect-based sentiment analysis and text mining](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IXSuDEgAAAAJ&citation_for_view=IXSuDEgAAAAJ:maZDTaKrznsC) | `ABSA · Text Mining` |
+| ***Expert Systems with Applications*** *(Q1)* | 2022 | [On the Co-authorship network analysis in the Process Mining research community](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IXSuDEgAAAAJ&citation_for_view=IXSuDEgAAAAJ:UeHWp8X0CEIC) *(73+ cites)* | `Process Mining · SNA` |
+| ***Journal of Cleaner Production*** *(Q1)* | 2023 | [Co-authorship network analysis of AI applications in sustainable supply chains](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IXSuDEgAAAAJ&citation_for_view=IXSuDEgAAAAJ:LkGwnXOMwfcC) *(96+ cites)* | `AI · Network Science` |
+| ***Annals of Operations Research*** *(Q1)* | 2026 | [Mapping the emergence and maturation of sustainable supply chain technologies: a patent-based assessment of technology life cycles](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IXSuDEgAAAAJ&citation_for_view=IXSuDEgAAAAJ:hFOr9nPyWt4C) | `Lifecycle Modeling` |
+| ***Computers & Industrial Engineering*** *(Q1)* | 2024 | [The convergence of IoT and sustainability in global supply chains: Patterns, trends, and future directions](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IXSuDEgAAAAJ&citation_for_view=IXSuDEgAAAAJ:QIV2ME_5wuYC) *(37+ cites)* | `IoT · Data Mining` |
+| ***Applied Network Science*** *(Springer)* | 2026 | [Topological vulnerability and resilience assessment of urban metro networks: a comparative analysis of six global cities](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IXSuDEgAAAAJ&citation_for_view=IXSuDEgAAAAJ:f2IySw72cVMC) | `Graph Resilience` |
+| ***Energy Nexus*** *(Q1)* | 2026 | [Mapping the energy-transition innovation landscape with semantic patent embeddings](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IXSuDEgAAAAJ&citation_for_view=IXSuDEgAAAAJ:u_35RYKgDlwC) | `Embeddings · UMAP` |
+| ***Computing*** *(Springer)* | 2026 | [Unveiling digital entrepreneurial networks: an actor-network and social network analysis approach using Instagram data](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IXSuDEgAAAAJ&citation_for_view=IXSuDEgAAAAJ:vV6vV6tmYwMC) | `Graph Mining · SNA` |
+| ***IEEE Access*** | 2025 | [Network-Based Video Recommendation Using Viewing Patterns and Modularity Analysis: An Integrated Framework](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IXSuDEgAAAAJ&citation_for_view=IXSuDEgAAAAJ:hC7cP41nSMkC) | `RecSys · Modularity` |
+| ***IEEE Access*** | 2025 | [Unveiling the evolution of educational technologies: A patent-based clustering and life cycle analysis](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IXSuDEgAAAAJ&citation_for_view=IXSuDEgAAAAJ:j3f4tGmQtD8C) | `Clustering · Patents` |
+| ***arXiv Preprint*** | 2024 | [Revolutionizing process mining: A novel architecture for ChatGPT integration and enhanced user experience through optimized prompt engineering](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IXSuDEgAAAAJ&citation_for_view=IXSuDEgAAAAJ:M3ejUd6NZC8C) *(27+ cites)* | `LLMs · Process Mining` |
+
+</details>
+
+---
+
 ### 📈 GitHub Analytics
 
 <div align="center">
@@ -176,5 +183,5 @@ class MehrdadMaghsoudi:
 
 ---
 
-<!-- Footer Wave -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00b4d8,50:0f4c75,100:0d1117&height=110&section=footer" width="100%" alt="Footer Banner" />
+<!-- Self-Hosted Footer Banner -->
+<img src="./assets/footer.svg" width="100%" alt="Footer Banner" />
